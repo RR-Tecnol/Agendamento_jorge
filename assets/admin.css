@@ -1,0 +1,204 @@
+/* Estilos para interface administrativa */
+.greens-admin-wrap {
+    margin: 20px 0;
+}
+
+.greens-admin-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #E41B1C;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.greens-admin-container {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 30px;
+}
+
+.greens-admin-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.greens-admin-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.greens-admin-section:last-child {
+    border-bottom: none;
+}
+
+.greens-admin-section h2 {
+    color: #E41B1C;
+    font-size: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.greens-admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.greens-admin-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.greens-admin-field label {
+    font-weight: 600;
+    color: #333;
+}
+
+.greens-admin-field input,
+.greens-admin-field select,
+.greens-admin-field textarea {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.greens-admin-field input:focus,
+.greens-admin-field select:focus,
+.greens-admin-field textarea:focus {
+    border-color: #E41B1C;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(228, 27, 28, 0.1);
+}
+
+.greens-admin-field .description {
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+.greens-status-success {
+    background: #e8f5e8;
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid #E41B1C;
+    font-weight: 500;
+}
+
+.greens-status-error {
+    background: #ffebee;
+    color: #c62828;
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid #f44336;
+    font-weight: 500;
+}
+
+.greens-admin-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding-top: 30px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.greens-admin-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.greens-admin-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.greens-admin-card h3 {
+    color: #E41B1C;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.greens-admin-card ol,
+.greens-admin-card ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.greens-admin-card li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.greens-admin-card code {
+    background: #f5f5f5;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+}
+
+.color-sample {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.greens-test-result {
+    margin-left: 10px;
+    font-weight: 500;
+}
+
+.greens-test-result.success {
+    color: #E41B1C;
+}
+
+.greens-test-result.error {
+    color: #f44336;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+    .greens-admin-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .greens-admin-sidebar {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .greens-admin-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .greens-admin-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .greens-admin-form {
+        padding: 20px;
+    }
+    
+    .greens-admin-card {
+        padding: 20px;
+    }
+}
+
